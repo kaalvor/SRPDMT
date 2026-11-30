@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="srpdmt_cache"
+        path="." />
+    <files-path
+        name="srpdmt_files"
+        path="." />
+</paths>

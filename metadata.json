@@ -1,0 +1,6 @@
+{
+  "name": "SRPDMT",
+  "description": "SRPDMT – Ultimate Gaming Recorder & Toolkit for native Android screen recording, floating gaming controls, screenshots, integrated facecam, and local MediaStore gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

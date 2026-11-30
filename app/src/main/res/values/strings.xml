@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SRPDMT</string>
+    <string name="app_full_title">SRPDMT Gaming Recorder</string>
+    <string name="channel_recording_name">Screen Recording</string>
+    <string name="channel_recording_desc">Active screen recording controls and status</string>
+    <string name="channel_screenshot_name">Gameplay Screenshots</string>
+    <string name="channel_screenshot_desc">Notifications for captured gameplay screenshots</string>
+    <string name="channel_overlay_name">Floating Gaming Controls</string>
+    <string name="channel_overlay_desc">Keeps floating gaming controls and facecam active over games</string>
+</resources>
